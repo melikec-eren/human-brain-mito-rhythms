@@ -48,6 +48,10 @@ The mtRNA pathways that did survive share 6 of their genes, the FASTK family. Sc
 
 Bulk cortex, so a cell type specific rhythm would be diluted beyond recovery. Post-mortem time of death is an estimate with its own error. One sample per subject per region, so no individual is followed across the day. Amplitudes throughout are small, 0.01 to 0.03 in log2 units at pathway level, which is near the floor of what this platform and design can support.
 
+## Code
+
+The scoring, the nulls and the power calculations come from [mitoscore](https://github.com/melikec-eren/mitoscore), a small tested package pulled out of this work.
+
 ## Public data
 
 - Human prefrontal cortex, BA11 and BA47: GEO GSE71620
