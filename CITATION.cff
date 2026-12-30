@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this analysis, please cite it as below.
+title: "Mitochondrial rhythms in the human brain, and a null that eats them"
+abstract: >-
+  A pre-specified test of whether mitochondrial pathways cycle over the day in
+  the human prefrontal cortex, using 292 post-mortem samples with a recorded
+  time of death. The prediction was not confirmed, and an apparent gene-level
+  signal does not survive a permutation null that preserves the correlation
+  between genes.
+authors:
+  - family-names: Eren
+    given-names: Melike Cansel
+    orcid: https://orcid.org/0000-0001-8629-6145
+date-released: 2026-12-30
+license: MIT
+repository-code: https://github.com/melikec-eren/human-brain-mito-rhythms
+keywords:
+  - circadian
+  - mitochondria
+  - human brain
+  - transcriptomics
+  - null model
